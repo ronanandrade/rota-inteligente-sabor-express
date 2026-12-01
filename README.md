@@ -324,7 +324,3 @@ src/main.py                   entrada
 tests/test_algoritmos.py      testes
 outputs/                      PNG, CSV e resultados.md desta execução
 ```
-
-## 10. Vídeo
-
-Vídeo pitch (YouTube, até 4 minutos): https://www.youtube.com/watch?v=COLOQUE_O_LINK_AQUI
