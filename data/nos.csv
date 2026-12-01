@@ -1,0 +1,37 @@
+id,nome,tipo,linha,coluna,x_km,y_km
+n00,Glicério,bairro,0,0,0.032875,-0.007335
+n01,Cambuci,bairro,0,1,0.893032,0.023684
+n02,Aclimação,bairro,0,2,1.651301,0.057075
+n03,Liberdade,bairro,0,3,2.581337,0.034328
+n04,Vila Mariana,bairro,0,4,3.355374,-0.005954
+n05,Mooca,bairro,0,5,4.234496,0.051212
+n06,Brás,bairro,1,0,0.017264,0.888731
+n07,São José,bairro,1,1,0.84321,0.817269
+n08,Bom Jesus,bairro,1,2,1.70655,0.797658
+n09,Santa Luzia,bairro,1,3,2.589316,0.8658
+n10,Jardim América,bairro,1,4,3.430971,0.832543
+n11,Tatuapé,bairro,1,5,4.306484,0.897175
+n12,Vila Esperança,bairro,2,0,0.033406,1.663357
+n13,Mercado Municipal,ponto,2,1,0.846007,1.645256
+n14,Praça da Sé,praca,2,2,1.658515,1.721966
+n15,Cozinha Central,deposito,2,3,2.579371,1.756101
+n16,Rua das Flores,bairro,2,4,3.379099,1.684455
+n17,Vila Nova,bairro,2,5,4.246347,1.662737
+n18,República,bairro,3,0,-0.044409,2.547085
+n19,Anhangabaú,bairro,3,1,0.817229,2.570378
+n20,Largo do Rosário,praca,3,2,1.692458,2.589921
+n21,Rua do Comércio,bairro,3,3,2.574032,2.527484
+n22,Bairro Alto,bairro,3,4,3.439871,2.586572
+n23,Santa Cecília,bairro,3,5,4.236497,2.524599
+n24,Canindé,bairro,4,0,0.021899,3.35677
+n25,Parque Municipal,praca,4,1,0.813989,3.340883
+n26,Santa Ifigênia,bairro,4,2,1.734431,3.419782
+n27,Estação Central,ponto,4,3,2.57462,3.433687
+n28,Bela Vista,bairro,4,4,3.39507,3.408249
+n29,Consolação,bairro,4,5,4.206776,3.353744
+n30,Barra Funda,bairro,5,0,0.020208,4.246532
+n31,Higienópolis,bairro,5,1,0.857828,4.2818
+n32,Campos Elíseos,bairro,5,2,1.716166,4.25643
+n33,Vila Buarque,bairro,5,3,2.557105,4.226474
+n34,Santana,bairro,5,4,3.343698,4.242406
+n35,Pari,bairro,5,5,4.21575,4.239023
