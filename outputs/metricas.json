@@ -1,0 +1,84 @@
+{
+  "nos": 36,
+  "arestas": 60,
+  "pedidos": 28,
+  "paradas": 18,
+  "v_max_kmh": 41.377,
+  "pares": 43,
+  "folga_heuristica_min": 0.15880813528189952,
+  "k": 3,
+  "inercia": 34.21465472980833,
+  "silhueta": 0.3700561540017107,
+  "criterios": {
+    "pares": 43,
+    "caminhos_diferentes": 8,
+    "percentual": 18.6046511627907,
+    "folga_media_km": 0.014055790697674438,
+    "economia_media_min": 0.11861697674418611
+  },
+  "melhorias": {
+    "vs_manual_distancia_pct": 33.53420492518864,
+    "vs_manual_tempo_pct": 29.33684363414543,
+    "vs_manual_makespan_pct": 72.2204426094226,
+    "vs_manual_espera_pct": 81.42568323143011,
+    "vs_chegada_distancia_pct": 36.65323223770468,
+    "vs_chegada_tempo_pct": 30.20952172883379,
+    "vs_chegada_makespan_pct": 27.3084419642457,
+    "vs_chegada_espera_pct": 48.13256621462414
+  },
+  "destino_exemplo": "n30",
+  "destino_exemplo_nome": "Barra Funda",
+  "dbscan": [
+    {
+      "eps_km": 0.8161211148867551,
+      "min_samples": 3,
+      "clusters": 0,
+      "ruido": 18,
+      "silhueta": null
+    },
+    {
+      "eps_km": 0.8364033651340792,
+      "min_samples": 2,
+      "clusters": 5,
+      "ruido": 4,
+      "silhueta": 0.4154323745402483
+    }
+  ],
+  "curva_k": [
+    {
+      "k": 2,
+      "inercia": 58.45479252092983,
+      "silhueta": 0.35763407418940624
+    },
+    {
+      "k": 3,
+      "inercia": 34.21465472980833,
+      "silhueta": 0.3700561540017107
+    },
+    {
+      "k": 4,
+      "inercia": 22.68581728044946,
+      "silhueta": 0.31055535502530246
+    },
+    {
+      "k": 5,
+      "inercia": 15.514486801420588,
+      "silhueta": 0.34010734633250606
+    },
+    {
+      "k": 6,
+      "inercia": 11.13093443375638,
+      "silhueta": 0.385797576900635
+    },
+    {
+      "k": 7,
+      "inercia": 8.447056181255917,
+      "silhueta": 0.35627141786257294
+    },
+    {
+      "k": 8,
+      "inercia": 6.030854374085417,
+      "silhueta": 0.33595955197829597
+    }
+  ]
+}

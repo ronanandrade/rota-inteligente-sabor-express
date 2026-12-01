@@ -1,0 +1,5 @@
+estrategia,entregadores,paradas,pedidos,distancia_total_km,tempo_total_min,makespan_min,tempo_medio_entrega_min,nos_expandidos
+"Manual: 1 entregador, ordem de chegada",1,18,28,64.482322,168.78515499999997,168.78515499999997,81.79315688888887,191
+Divisão por chegada: 3 entregadores,3,18,28,67.65726099999999,170.89568799999998,64.50235799999999,29.291057888888886,191
+K-Means + ordem de chegada,3,18,28,52.980489000000006,148.271005,62.61025899999999,25.90262022222222,151
+K-Means + vizinho mais próximo + A*,3,18,28,42.858688,119.26891799999999,46.887769,15.192520055555555,100

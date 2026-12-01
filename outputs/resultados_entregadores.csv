@@ -1,0 +1,11 @@
+entregador,estrategia,paradas,pedidos,distancia_km,tempo_min,nos_expandidos,sequencia
+Entregador único,"Manual: 1 entregador, ordem de chegada",18,28,64.482322,168.78515499999997,191,Campos Elíseos > Santana > Santa Luzia > Consolação > Santa Ifigênia > Estação Central > Santa Cecília > Bela Vista > Praça da Sé > Canindé > Mercado Municipal > Bairro Alto > Largo do Rosário > Cambuci > Mooca > Vila Mariana > Aclimação > República
+Entregador 1,Divisão por chegada: 3 entregadores,6,10,21.574063,53.252082,58,Campos Elíseos > Santana > Santa Luzia > Consolação > Santa Ifigênia > Estação Central
+Entregador 2,Divisão por chegada: 3 entregadores,6,9,21.640532999999998,53.141248,61,Santa Cecília > Bela Vista > Praça da Sé > Canindé > Mercado Municipal > Bairro Alto
+Entregador 3,Divisão por chegada: 3 entregadores,6,9,24.442664999999998,64.50235799999999,72,Largo do Rosário > Cambuci > Mooca > Vila Mariana > Aclimação > República
+Entregador 1,K-Means + ordem de chegada,4,7,10.310106,27.287574,25,Santa Luzia > Mooca > Vila Mariana > Aclimação
+Entregador 2,K-Means + ordem de chegada,8,12,20.800357,62.61025899999999,59,Campos Elíseos > Santana > Consolação > Santa Ifigênia > Estação Central > Santa Cecília > Bela Vista > Bairro Alto
+Entregador 3,K-Means + ordem de chegada,6,9,21.870026000000003,58.373172,67,Praça da Sé > Canindé > Mercado Municipal > Largo do Rosário > Cambuci > República
+Entregador 1,K-Means + vizinho mais próximo + A*,4,7,10.310106,27.287574,20,Santa Luzia > Vila Mariana > Mooca > Aclimação
+Entregador 2,K-Means + vizinho mais próximo + A*,8,12,16.324998,46.887769,39,Estação Central > Bela Vista > Santana > Campos Elíseos > Santa Ifigênia > Bairro Alto > Santa Cecília > Consolação
+Entregador 3,K-Means + vizinho mais próximo + A*,6,9,16.223584000000002,45.093574999999994,41,Praça da Sé > Mercado Municipal > Largo do Rosário > República > Canindé > Cambuci

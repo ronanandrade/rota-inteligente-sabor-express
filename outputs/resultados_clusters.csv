@@ -1,0 +1,19 @@
+id_no,bairro,x_km,y_km,cluster,entregador,pedidos
+n02,Aclimação,1.651301,0.057075,2,Entregador 1,1
+n05,Mooca,4.234496,0.051212,2,Entregador 1,2
+n09,Santa Luzia,2.589316,0.8658,2,Entregador 1,2
+n04,Vila Mariana,3.355374,-0.005954,2,Entregador 1,2
+n22,Bairro Alto,3.439871,2.586572,0,Entregador 2,1
+n28,Bela Vista,3.39507,3.408249,0,Entregador 2,1
+n32,Campos Elíseos,1.716166,4.25643,0,Entregador 2,3
+n29,Consolação,4.206776,3.353744,0,Entregador 2,1
+n27,Estação Central,2.57462,3.433687,0,Entregador 2,2
+n23,Santa Cecília,4.236497,2.524599,0,Entregador 2,2
+n26,Santa Ifigênia,1.734431,3.419782,0,Entregador 2,1
+n34,Santana,3.343698,4.242406,0,Entregador 2,1
+n01,Cambuci,0.893032,0.023684,1,Entregador 3,1
+n24,Canindé,0.021899,3.35677,1,Entregador 3,1
+n20,Largo do Rosário,1.692458,2.589921,1,Entregador 3,2
+n13,Mercado Municipal,0.846007,1.645256,1,Entregador 3,2
+n14,Praça da Sé,1.658515,1.721966,1,Entregador 3,2
+n18,República,-0.044409,2.547085,1,Entregador 3,1

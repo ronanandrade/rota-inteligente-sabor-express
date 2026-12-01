@@ -1,0 +1,29 @@
+id_pedido,id_no,bairro,cliente,horario,itens
+p01,n32,Campos Elíseos,Gabriela Martins,11:15,2
+p02,n34,Santana,Vanessa Lopes,11:19,3
+p03,n32,Campos Elíseos,Camila Rocha,11:22,4
+p04,n09,Santa Luzia,Isabela Ferreira,11:25,1
+p05,n29,Consolação,Otávio Ramos,11:29,3
+p06,n26,Santa Ifigênia,Eduarda Pires,11:32,3
+p07,n27,Estação Central,Marcos Vieira,11:35,1
+p08,n23,Santa Cecília,João Pedro Costa,11:38,4
+p09,n28,Bela Vista,Sara Barbosa,11:40,3
+p10,n09,Santa Luzia,Wagner Araújo,11:42,2
+p11,n14,Praça da Sé,Patrícia Teixeira,11:45,4
+p12,n24,Canindé,Natália Cardoso,11:47,2
+p13,n32,Campos Elíseos,Helena Azevedo,11:50,4
+p14,n13,Mercado Municipal,Diego Alves,11:54,1
+p15,n22,Bairro Alto,Rafael Moreira,11:56,4
+p16,n20,Largo do Rosário,Henrique Dias,11:58,4
+p17,n01,Cambuci,Felipe Nogueira,12:00,4
+p18,n05,Mooca,Thiago Correia,12:02,2
+p19,n20,Largo do Rosário,Ana Souza,12:05,1
+p20,n27,Estação Central,Fernanda Ribeiro,12:08,3
+p21,n04,Vila Mariana,Beatriz Campos,12:12,4
+p22,n02,Aclimação,Igor Batista,12:15,2
+p23,n14,Praça da Sé,Gustavo Cunha,12:18,2
+p24,n23,Santa Cecília,Caio Monteiro,12:22,2
+p25,n05,Mooca,Daniel Freitas,12:24,2
+p26,n18,República,Yasmin Duarte,12:26,1
+p27,n04,Vila Mariana,Bruno Lima,12:28,4
+p28,n13,Mercado Municipal,Larissa Mendes,12:32,3

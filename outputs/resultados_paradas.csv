@@ -1,0 +1,73 @@
+estrategia,entregador,ordem,id_no,bairro,chegada_min,pedidos_na_parada
+"Manual: 1 entregador, ordem de chegada",Entregador único,1,n32,Campos Elíseos,7.871341,3
+"Manual: 1 entregador, ordem de chegada",Entregador único,2,n34,Santana,14.756022000000002,1
+"Manual: 1 entregador, ordem de chegada",Entregador único,3,n09,Santa Luzia,23.646554000000002,2
+"Manual: 1 entregador, ordem de chegada",Entregador único,4,n29,Consolação,34.946428,1
+"Manual: 1 entregador, ordem de chegada",Entregador único,5,n26,Santa Ifigênia,46.146153,1
+"Manual: 1 entregador, ordem de chegada",Entregador único,6,n27,Estação Central,50.348233,2
+"Manual: 1 entregador, ordem de chegada",Entregador único,7,n23,Santa Cecília,59.784807,2
+"Manual: 1 entregador, ordem de chegada",Entregador único,8,n28,Bela Vista,66.679188,1
+"Manual: 1 entregador, ordem de chegada",Entregador único,9,n14,Praça da Sé,74.409241,2
+"Manual: 1 entregador, ordem de chegada",Entregador único,10,n24,Canindé,84.72651099999999,1
+"Manual: 1 entregador, ordem de chegada",Entregador único,11,n13,Mercado Municipal,93.76106999999999,2
+"Manual: 1 entregador, ordem de chegada",Entregador único,12,n22,Bairro Alto,101.45178499999999,1
+"Manual: 1 entregador, ordem de chegada",Entregador único,13,n20,Largo do Rosário,109.07677899999999,2
+"Manual: 1 entregador, ordem de chegada",Entregador único,14,n01,Cambuci,121.41736099999999,1
+"Manual: 1 entregador, ordem de chegada",Entregador único,15,n05,Mooca,135.89483299999998,2
+"Manual: 1 entregador, ordem de chegada",Entregador único,16,n04,Vila Mariana,139.71772099999998,2
+"Manual: 1 entregador, ordem de chegada",Entregador único,17,n02,Aclimação,146.669087,1
+"Manual: 1 entregador, ordem de chegada",Entregador único,18,n18,República,160.97370999999998,1
+Divisão por chegada: 3 entregadores,Entregador 1,1,n32,Campos Elíseos,7.871341,3
+Divisão por chegada: 3 entregadores,Entregador 1,2,n34,Santana,14.756022000000002,1
+Divisão por chegada: 3 entregadores,Entregador 1,3,n09,Santa Luzia,23.646554000000002,2
+Divisão por chegada: 3 entregadores,Entregador 1,4,n29,Consolação,34.946428,1
+Divisão por chegada: 3 entregadores,Entregador 1,5,n26,Santa Ifigênia,46.146153,1
+Divisão por chegada: 3 entregadores,Entregador 1,6,n27,Estação Central,50.348233,2
+Divisão por chegada: 3 entregadores,Entregador 2,1,n23,Santa Cecília,6.561307,2
+Divisão por chegada: 3 entregadores,Entregador 2,2,n28,Bela Vista,13.455687999999999,1
+Divisão por chegada: 3 entregadores,Entregador 2,3,n14,Praça da Sé,21.185741,2
+Divisão por chegada: 3 entregadores,Entregador 2,4,n24,Canindé,31.503011,1
+Divisão por chegada: 3 entregadores,Entregador 2,5,n13,Mercado Municipal,40.53757,2
+Divisão por chegada: 3 entregadores,Entregador 2,6,n22,Bairro Alto,48.228285,1
+Divisão por chegada: 3 entregadores,Entregador 3,1,n20,Largo do Rosário,4.793982,2
+Divisão por chegada: 3 entregadores,Entregador 3,2,n01,Cambuci,17.134563999999997,1
+Divisão por chegada: 3 entregadores,Entregador 3,3,n05,Mooca,31.612035999999996,2
+Divisão por chegada: 3 entregadores,Entregador 3,4,n04,Vila Mariana,35.434923999999995,2
+Divisão por chegada: 3 entregadores,Entregador 3,5,n02,Aclimação,42.386289999999995,1
+Divisão por chegada: 3 entregadores,Entregador 3,6,n18,República,56.690912999999995,1
+K-Means + ordem de chegada,Entregador 1,1,n09,Santa Luzia,1.510668,2
+K-Means + ordem de chegada,Entregador 1,2,n05,Mooca,10.020142,2
+K-Means + ordem de chegada,Entregador 1,3,n04,Vila Mariana,13.843029999999999,2
+K-Means + ordem de chegada,Entregador 1,4,n02,Aclimação,20.794396,1
+K-Means + ordem de chegada,Entregador 2,1,n32,Campos Elíseos,7.871341,3
+K-Means + ordem de chegada,Entregador 2,2,n34,Santana,14.756022000000002,1
+K-Means + ordem de chegada,Entregador 2,3,n29,Consolação,21.733605,1
+K-Means + ordem de chegada,Entregador 2,4,n26,Santa Ifigênia,32.93333,1
+K-Means + ordem de chegada,Entregador 2,5,n27,Estação Central,37.13541,2
+K-Means + ordem de chegada,Entregador 2,6,n23,Santa Cecília,46.571984,2
+K-Means + ordem de chegada,Entregador 2,7,n28,Bela Vista,53.466364999999996,1
+K-Means + ordem de chegada,Entregador 2,8,n22,Bairro Alto,57.697295999999994,1
+K-Means + ordem de chegada,Entregador 3,1,n14,Praça da Sé,1.495041,2
+K-Means + ordem de chegada,Entregador 3,2,n24,Canindé,11.812311000000001,1
+K-Means + ordem de chegada,Entregador 3,3,n13,Mercado Municipal,20.846870000000003,2
+K-Means + ordem de chegada,Entregador 3,4,n20,Largo do Rosário,25.428522,2
+K-Means + ordem de chegada,Entregador 3,5,n01,Cambuci,37.769104,1
+K-Means + ordem de chegada,Entregador 3,6,n18,República,50.561727,1
+K-Means + vizinho mais próximo + A*,Entregador 1,1,n09,Santa Luzia,1.510668,2
+K-Means + vizinho mais próximo + A*,Entregador 1,2,n04,Vila Mariana,6.197254,2
+K-Means + vizinho mais próximo + A*,Entregador 1,3,n05,Mooca,10.020142,2
+K-Means + vizinho mais próximo + A*,Entregador 1,4,n02,Aclimação,20.794396,1
+K-Means + vizinho mais próximo + A*,Entregador 2,1,n27,Estação Central,2.903849,2
+K-Means + vizinho mais próximo + A*,Entregador 2,2,n28,Bela Vista,6.235012,1
+K-Means + vizinho mais próximo + A*,Entregador 2,3,n34,Santana,9.546113,1
+K-Means + vizinho mais próximo + A*,Entregador 2,4,n32,Campos Elíseos,16.430794,3
+K-Means + vizinho mais próximo + A*,Entregador 2,5,n26,Santa Ifigênia,20.23201,1
+K-Means + vizinho mais próximo + A*,Entregador 2,6,n22,Bairro Alto,29.890006,1
+K-Means + vizinho mais próximo + A*,Entregador 2,7,n23,Santa Cecília,33.870664,2
+K-Means + vizinho mais próximo + A*,Entregador 2,8,n29,Consolação,37.098563,1
+K-Means + vizinho mais próximo + A*,Entregador 3,1,n14,Praça da Sé,1.495041,2
+K-Means + vizinho mais próximo + A*,Entregador 3,2,n13,Mercado Municipal,2.777752,2
+K-Means + vizinho mais próximo + A*,Entregador 3,3,n20,Largo do Rosário,7.359404,2
+K-Means + vizinho mais próximo + A*,Entregador 3,4,n18,República,14.102824,1
+K-Means + vizinho mais próximo + A*,Entregador 3,5,n24,Canindé,18.10369,1
+K-Means + vizinho mais próximo + A*,Entregador 3,6,n01,Cambuci,34.897178999999994,1

@@ -1,0 +1,61 @@
+origem,destino,distancia_km,tempo_min,velocidade_kmh,tipo_via,nome_rua
+n00,n01,1.119693,4.106152,16.3612,rua,Rua Santa Clara
+n00,n06,1.108916,3.409776,19.513,rua,Rua Boa Vista
+n01,n02,0.988253,3.703218,16.0118,rua,Rua das Acácias
+n01,n07,1.01387,3.399188,17.8961,rua,Rua Ceará
+n02,n03,1.164585,3.623645,19.2831,rua,Travessa da Estação
+n02,n08,1.007417,3.250204,18.5973,rua,Rua do Carmo
+n03,n04,1.005887,3.327721,18.1365,rua,Travessa do Mercado
+n03,n09,0.903625,1.358865,39.8991,avenida,Avenida Brasil
+n04,n05,1.088185,3.822888,17.079,rua,Travessa do Rosário
+n04,n10,1.033422,3.549246,17.47,rua,Rua do Sol
+n05,n11,1.086216,4.145177,15.7226,rua,Rua das Hortênsias
+n06,n07,1.026849,3.434622,17.9382,rua,Rua do Bosque Alto
+n06,n12,0.96904,2.962579,19.6256,rua,Rua do Mercado
+n07,n08,1.143867,4.101278,16.7343,rua,Rua Recife
+n07,n13,1.098219,4.359742,15.114,rua,Rua do Príncipe
+n08,n09,1.232944,4.248723,17.4115,rua,Rua do Bosque
+n08,n14,1.259581,4.903128,15.4136,rua,Rua do Horto
+n09,n10,1.101406,3.78631,17.4535,rua,Rua Sete de Setembro
+n09,n15,0.992771,1.510668,39.4304,avenida,Avenida Brasil
+n10,n11,1.145854,4.208856,16.3349,rua,Rua Porto Alegre
+n10,n16,1.092196,3.722676,17.6034,rua,Rua do Rosário
+n11,n17,0.997532,3.961578,15.1081,rua,Rua da Esperança
+n12,n13,0.899044,1.303687,41.377,avenida,Avenida Central
+n12,n18,1.104716,3.730006,17.7702,rua,Rua das Magnólias
+n13,n14,0.855855,1.282711,40.0334,avenida,Avenida Central
+n13,n19,1.176049,3.85651,18.2971,rua,Rua São João
+n14,n15,1.011941,1.495041,40.6119,avenida,Avenida Central
+n14,n20,1.07656,3.298941,19.5801,rua,Rua da Alfândega
+n15,n16,0.849836,1.407615,36.2245,avenida,Avenida Central
+n15,n21,0.836499,1.312996,38.2255,avenida,Avenida Brasil
+n16,n17,0.959809,1.409773,40.8495,avenida,Avenida Central
+n16,n22,1.154691,3.505348,19.7645,rua,Rua do Cruzeiro
+n17,n23,1.096675,3.743919,17.5753,rua,Rua Direita
+n18,n19,1.091296,3.327088,19.6802,rua,Rua Nova
+n18,n24,1.015193,4.000866,15.2246,rua,Rua Benjamin Constant
+n19,n20,1.136608,3.416332,19.9619,rua,Travessa das Flores
+n19,n25,1.063693,3.405089,18.743,rua,Rua São Francisco
+n20,n21,1.219922,3.759931,19.4672,rua,Rua São Bento
+n20,n26,1.091328,3.949413,16.5796,rua,Rua do Seminário
+n21,n22,1.179379,3.865063,18.3083,rua,Rua São Pedro
+n21,n27,0.96954,1.590853,36.5668,avenida,Avenida Brasil
+n22,n23,1.082228,3.980658,16.3123,rua,Rua do Girassol
+n22,n28,1.142697,4.230931,16.2049,rua,Rua da Conceição
+n23,n29,1.030539,3.227899,19.1556,rua,Rua das Palmeiras
+n24,n25,0.988403,3.730691,15.8963,rua,Rua do Lago
+n24,n30,1.181507,3.659276,19.3728,rua,Rua Marechal Deodoro
+n25,n26,1.159722,4.204024,16.5516,rua,Rua Tiradentes
+n25,n31,1.280972,3.870181,19.8591,rua,Rua Bahia
+n26,n27,1.10091,4.20208,15.7195,rua,Rua das Camélias
+n26,n32,1.023053,3.801216,16.1483,rua,Rua Dom Pedro II
+n27,n28,1.020907,3.331163,18.3883,rua,Rua da Concórdia
+n27,n33,0.832429,1.279413,39.038,avenida,Avenida Brasil
+n28,n29,1.094176,3.666482,17.9056,rua,Rua da Quitanda
+n28,n34,1.049652,3.311101,19.0206,rua,Rua Floriano Peixoto
+n29,n35,1.194102,3.832389,18.6949,rua,Rua das Violetas
+n30,n31,1.042579,4.005093,15.6188,rua,Rua Quinze de Novembro
+n31,n32,1.191001,4.206527,16.9879,rua,Rua do Ouvidor
+n32,n33,1.07218,3.688079,17.4429,rua,Rua Santa Rita
+n33,n34,1.053712,3.196602,19.7781,rua,Rua das Laranjeiras
+n34,n35,1.108875,3.390364,19.624,rua,Rua da Matriz
